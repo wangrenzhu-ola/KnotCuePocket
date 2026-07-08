@@ -1,4 +1,4 @@
-import Checkedation
+import Foundation
 
 struct KnotCueEngine {
     static func evaluate(_ draft: KnotCueDraft, previous: KnotCueRecord?) -> (cue: KnotCueState, reason: String, cueHex: String, comparison: String) {

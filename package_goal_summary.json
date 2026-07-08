@@ -14,14 +14,13 @@
     "ios-compliance-acceptance",
     "ios_runtime_acceptance"
   ],
-  "package_goal_figure.rope_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-004-knotcue-pocket-practice/package_goal_figure.rope.md",
+  "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-005-knotcue-pocket/package_goal_map.md",
   "repo_path": "/Users/wangrenzhu/work/KnotCuePocket",
   "repo_url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
   "github_public_repo_url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
   "xcodeproj_ref": "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket.xcodeproj",
   "commit_refs": [
-    "f2b26f5 Add KnotCue build runtime and RealAcceptance evidence",
-    "8f200e2 Build KnotCue Pocket SwiftUI app from PM goal"
+    "0f89525 Build KnotCue Pocket SwiftUI app from PM goal"
   ],
   "build_ios_apps_evidence_refs": [
     "/Users/wangrenzhu/work/KnotCuePocket/evidence/source_shape_readback.json",

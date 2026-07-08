@@ -1,4 +1,4 @@
-import Checkedation
+import Foundation
 import StoreKit
 import Combine
 

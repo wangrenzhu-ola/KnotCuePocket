@@ -1,0 +1,22 @@
+{
+  "source_repo_path": "/Users/wangrenzhu/work/KnotCuePocket",
+  "xcodeproj": [
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket.xcodeproj"
+  ],
+  "package_swift": "/Users/wangrenzhu/work/KnotCuePocket/Package.swift",
+  "source_files": [
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueStudioView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueStore.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/AppView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/PaywallView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCuePocketApp.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/HomeView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueDetailView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/VisualComponents.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/Models.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/SettingsPrivacyView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueIntents.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueEngine.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/PremiumStore.swift"
+  ]
+}

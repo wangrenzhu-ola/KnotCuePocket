@@ -17,7 +17,7 @@ struct AppView: View {
                         }
                     }
             }
-            .tabItem { Label("Scenes", systemImage: "figure.rope") }
+            .tabItem { Label("Scenes", systemImage: "link") }
 
             NavigationStack { SettingsPrivacyView() }
                 .tabItem { Label("Settings", systemImage: "gearshape") }

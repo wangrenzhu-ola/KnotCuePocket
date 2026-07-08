@@ -1,4 +1,4 @@
-import Checkedation
+import Foundation
 import Combine
 
 @MainActor
@@ -85,7 +85,7 @@ final class KnotCueStore: ObservableObject {
         Rope path cards: \(record.ropePathCards)
         Checkpoint beads: \(record.checkpointBeads)
         Pocket rescue cue: \(record.pocketRescueCue)
-        Steps/checkpoint beads/practice string: \(record.stepOne); \(record.stepTwo); \(record.stepThree); \(record.confidenceStamp)
+        Steps/checkpoint beads/confidence stamp: \(record.stepOne); \(record.stepTwo); \(record.stepThree); \(record.confidenceStamp)
         """
     }
 

@@ -1,5 +1,5 @@
 import AppIntents
-import Checkedation
+import Foundation
 
 struct DraftKnotCueIntent: AppIntent {
     static var title: LocalizedStringResource = "Draft Knot Cue"
@@ -19,6 +19,6 @@ struct DraftKnotCueIntent: AppIntent {
 
 struct KnotCueShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
-        AppShortcut(intent: DraftKnotCueIntent(), phrases: ["Draft a \(.applicationName) knot cue"], shortTitle: "Draft Knot Cue", systemImageName: "figure.rope")
+        AppShortcut(intent: DraftKnotCueIntent(), phrases: ["Draft a \(.applicationName) knot cue"], shortTitle: "Draft Knot Cue", systemImageName: "link")
     }
 }

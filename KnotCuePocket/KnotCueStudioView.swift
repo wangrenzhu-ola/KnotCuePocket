@@ -49,7 +49,7 @@ struct KnotCueStudioView: View {
                 TextField("Pocket rescue cue", text: $draft.pocketRescueCue, axis: .vertical)
                     .accessibilityLabel("Knot Cue pocket rescue cue")
             }
-            Section("Rope path cards / checkpoint beads / practice string") {
+            Section("Rope path cards / checkpoint beads / confidence stamp") {
                 TextField("Step one", text: $draft.stepOne, axis: .vertical)
                 TextField("Step two", text: $draft.stepTwo, axis: .vertical)
                 TextField("Step three", text: $draft.stepThree, axis: .vertical)

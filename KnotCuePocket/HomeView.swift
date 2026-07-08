@@ -35,7 +35,7 @@ struct HomeView: View {
             .padding()
         }
         .navigationTitle("Knot Cues")
-        .toolbar { ToolbarItem(placement: .topBarPracticeing) { Button("New") { startKnotCue() } } }
+        .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("New") { startKnotCue() } } }
         .task { await premium.loadProducts() }
     }
 

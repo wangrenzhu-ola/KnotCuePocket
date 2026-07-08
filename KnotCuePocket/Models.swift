@@ -1,4 +1,4 @@
-import Checkedation
+import Foundation
 import SwiftUI
 
 struct KnotCueRecord: Identifiable, Codable, Hashable {

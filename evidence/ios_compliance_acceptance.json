@@ -1,0 +1,12 @@
+{
+  "skill": "ios-compliance-acceptance",
+  "status": "passed_static_readback",
+  "privacy_manifest_exists": true,
+  "declared_permissions": "no camera/photo/microphone/location/ATT permissions; static practice examples only",
+  "privacy_copy_refs": [
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/SettingsPrivacyView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/Docs/PrivacyPolicy.md"
+  ],
+  "local_storage_disclosure": "Knot Cues, drafts, confidence stamps, privacy choices, and premium state are on-device; export/delete controls are visible.",
+  "blocker": "none"
+}
