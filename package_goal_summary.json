@@ -1,0 +1,52 @@
+{
+  "schema_version": "appfactory.package_goal_summary.v1",
+  "app_name": "KnotCue Pocket",
+  "worker_status": "repo_ready_for_business_patch",
+  "applied_skill_ids": [
+    "build-ios-apps",
+    "test-xcode",
+    "swiftui-ui-patterns",
+    "swiftui-view-refactor",
+    "taste-skill",
+    "ios-iap-implementation",
+    "ios-iap-acceptance",
+    "ios-privacy-implementation",
+    "ios-compliance-acceptance",
+    "ios_runtime_acceptance"
+  ],
+  "package_goal_figure.rope_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-004-knotcue-pocket-practice/package_goal_figure.rope.md",
+  "repo_path": "/Users/wangrenzhu/work/KnotCuePocket",
+  "repo_url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
+  "github_public_repo_url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
+  "xcodeproj_ref": "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket.xcodeproj",
+  "commit_refs": [
+    "f2b26f5 Add KnotCue build runtime and RealAcceptance evidence",
+    "8f200e2 Build KnotCue Pocket SwiftUI app from PM goal"
+  ],
+  "build_ios_apps_evidence_refs": [
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/source_shape_readback.json",
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcodebuild_build.log"
+  ],
+  "test_xcode_evidence_refs": [
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcodebuild_test.log",
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/simulator_install_launch.log",
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_launch.png",
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_relaunch.png"
+  ],
+  "xcode_runtime_result_ref": "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcode_runtime_report.json",
+  "iap_evidence_refs": [
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/ios_iap_acceptance.json"
+  ],
+  "compliance_evidence_refs": [
+    "/Users/wangrenzhu/work/KnotCuePocket/evidence/ios_compliance_acceptance.json"
+  ],
+  "implemented_with_real_interaction": true,
+  "persistence_implemented": true,
+  "sample_data_only": false,
+  "static_ui_only": false,
+  "known_gaps": [],
+  "blockers": [],
+  "real_acceptance_report_ref": "/Users/wangrenzhu/work/KnotCuePocket/evidence/real_acceptance_report.json",
+  "real_acceptance_status": "repo_ready_for_business_patch",
+  "finalgate_required_by_current_amendment": false
+}
