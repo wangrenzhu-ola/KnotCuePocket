@@ -20,6 +20,7 @@
   "github_public_repo_url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
   "xcodeproj_ref": "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket.xcodeproj",
   "commit_refs": [
+    "eb1a00d Add KnotCue build runtime and RealAcceptance evidence",
     "0f89525 Build KnotCue Pocket SwiftUI app from PM goal"
   ],
   "build_ios_apps_evidence_refs": [

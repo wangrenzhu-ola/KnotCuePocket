@@ -1,6 +1,6 @@
 {
   "schema_version": "real_acceptance.v2",
-  "generated_at": "2026-07-08T03:39:37.001699+00:00",
+  "generated_at": "2026-07-08T03:40:04.264155+00:00",
   "run_id": "codex-5app-production-20260708-095109",
   "app_index": 5,
   "app_name": "KnotCue Pocket",
@@ -54,6 +54,24 @@
     "goal_consumption": {
       "passed": true,
       "evidence": "/Users/wangrenzhu/work/KnotCuePocket/goal_consumption_report.json"
+    },
+    "github_public_repo_url": {
+      "passed": true,
+      "evidence": {
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
+        "visibility": "PUBLIC"
+      }
+    },
+    "git_state": {
+      "passed": true,
+      "evidence": {
+        "head_at_generation": "eb1a00d116fed4757b9cce58af6ca5d822d77411",
+        "origin_main_at_generation": "eb1a00d116fed4757b9cce58af6ca5d822d77411",
+        "status_short": "clean"
+      }
     }
   },
   "requirement_coverage_matrix": {
