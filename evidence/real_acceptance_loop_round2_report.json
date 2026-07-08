@@ -1,6 +1,6 @@
 {
   "schema_version": "real_acceptance_loop_round2_report.v1",
-  "generated_at": "2026-07-08T03:58:24.564681+00:00",
+  "generated_at": "2026-07-08T03:59:11.570397+00:00",
   "run_id": "codex-5app-production-20260708-095109",
   "app_index": 5,
   "app_name": "KnotCue Pocket",
@@ -280,7 +280,7 @@
   "commit_refs": {
     "base_head_before_loop": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
     "origin_main_before_loop": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
-    "final_loop_commit": "pending_until_commit; exact pushed commit is reported in handoff/final stdout because a commit cannot self-reference its final hash inside its own tree",
+    "final_loop_commit": "c444b6c3db2b7ed6037cbac105b3a72c6552fab0",
     "changed_files_pre_commit": [
       "KnotCuePocket/AppView.swift",
       "KnotCuePocket/HomeView.swift",
@@ -297,7 +297,9 @@
       "evidence/xcode_runtime_report.json",
       "evidence/xcodebuild_build.log",
       "evidence/xcodebuild_test.log"
-    ]
+    ],
+    "report_readback_commit": "pending_until_evidence_readback_commit",
+    "head_after_patch_commit": "c444b6c3db2b7ed6037cbac105b3a72c6552fab0"
   },
   "blockers": [],
   "status": "accepted_after_realacceptance_patch_loop"

@@ -1,6 +1,6 @@
 {
   "schema_version": "real_acceptance.v2",
-  "generated_at": "2026-07-08T03:58:24.564681+00:00",
+  "generated_at": "2026-07-08T03:59:11.570397+00:00",
   "run_id": "codex-5app-production-20260708-095109",
   "app_index": 5,
   "app_name": "KnotCue Pocket",
@@ -86,7 +86,9 @@
       "evidence": {
         "head_at_generation": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
         "origin_main_at_generation": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
-        "status_short": "M KnotCuePocket/AppView.swift\n M KnotCuePocket/HomeView.swift\n M KnotCuePocket/KnotCueEngine.swift\n M KnotCuePocket/KnotCueStudioView.swift\n M KnotCuePocket/Models.swift\n M KnotCuePocketTests/KnotCueEngineTests.swift\n M evidence/simulator_install_launch.log\n M evidence/source_shape_readback.json\n M evidence/xcode_runtime_report.json\n M evidence/xcodebuild_build.log\n M evidence/xcodebuild_test.log\n?? evidence/knotcue_round2_launch.png\n?? evidence/knotcue_round2_launch_relaunch.png\n?? evidence/real_acceptance_loop_round1_findings.json\n?? evidence/simulator_bootstatus.log"
+        "status_short": "M KnotCuePocket/AppView.swift\n M KnotCuePocket/HomeView.swift\n M KnotCuePocket/KnotCueEngine.swift\n M KnotCuePocket/KnotCueStudioView.swift\n M KnotCuePocket/Models.swift\n M KnotCuePocketTests/KnotCueEngineTests.swift\n M evidence/simulator_install_launch.log\n M evidence/source_shape_readback.json\n M evidence/xcode_runtime_report.json\n M evidence/xcodebuild_build.log\n M evidence/xcodebuild_test.log\n?? evidence/knotcue_round2_launch.png\n?? evidence/knotcue_round2_launch_relaunch.png\n?? evidence/real_acceptance_loop_round1_findings.json\n?? evidence/simulator_bootstatus.log",
+        "patch_loop_commit": "c444b6c3db2b7ed6037cbac105b3a72c6552fab0",
+        "head_after_patch_commit": "c444b6c3db2b7ed6037cbac105b3a72c6552fab0"
       }
     }
   },
