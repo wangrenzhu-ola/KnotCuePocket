@@ -1,0 +1,304 @@
+{
+  "schema_version": "real_acceptance_loop_round2_report.v1",
+  "generated_at": "2026-07-08T03:58:24.564681+00:00",
+  "run_id": "codex-5app-production-20260708-095109",
+  "app_index": 5,
+  "app_name": "KnotCue Pocket",
+  "repo_path": "/Users/wangrenzhu/work/KnotCuePocket",
+  "github_public_repo_url": "https://github.com/wangrenzhu-ola/KnotCuePocket",
+  "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-005-knotcue-pocket/package_goal_map.md",
+  "expanded_pm_refs_inspected": [
+    "pm_brief.md",
+    "current_version_requirements.md",
+    "acceptance_gates.md",
+    "design_qa_gates.md",
+    "design_blueprint.md",
+    "upstream_context.md",
+    "future_versions.md",
+    "product_goal.md",
+    "feature_blocks.md",
+    "acceptance.md",
+    "acceptance_matrix.json",
+    "goal_manifest.json",
+    "product_fingerprint.json",
+    "market_signal_audit.json",
+    "market_signal_audit.md"
+  ],
+  "acceptance_policy": "goal_amendment_v2_real_acceptance",
+  "before_after_delta": {
+    "before_head": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
+    "before_status": "repo_ready_for_business_patch_without_formal_App4_App5_round1_round2_patch_loop",
+    "round1_findings_ref": "evidence/real_acceptance_loop_round1_findings.json",
+    "patch_summary": [
+      "Replaced generic brick/model seed values with knot scenario rope path cards, checkpoint beads, pocket rescue cue, steps, and confidence stamp.",
+      "Retuned not-practiced/error copy from build-test/walk language to Knot Cue practice/checkpoint language.",
+      "Added product-specific empty-state accessibility label naming rope path cards, checkpoint beads, pocket rescue cue, and confidence stamp.",
+      "Hardened unit tests against stale generic template terms; fixed the test-loop mismatch by keeping practice step in review copy."
+    ],
+    "after_validation_status": "passed_build_test_runtime_source_readback",
+    "fixed_gap_ids": [
+      "APP5-PRODUCT-SEED-001",
+      "APP5-PRODUCT-COPY-001",
+      "APP5-A11Y-HARDEN-001",
+      "APP5-SOURCE-TEST-001",
+      "APP5-UX-SEED-001",
+      "APP5-EVIDENCE-LOOP-001",
+      "APP5-EVIDENCE-FRESH-001"
+    ]
+  },
+  "requirement_coverage_matrix": {
+    "REQ-CRUD-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-PERSIST-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-VIS-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/HomeView.swift empty-state accessibility label",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift",
+        "KnotCuePocket/Models.swift PM-specific ropePathCards/checkpointBeads/pocketRescueCue/stepOne/stepTwo/stepThree/confidenceStamp seeds",
+        "KnotCuePocket/VisualComponents.swift rope/checkpoint/confidence visuals"
+      ],
+      "pm_specific_refs": [
+        "KnotCuePocket/Models.swift PM-specific ropePathCards/checkpointBeads/pocketRescueCue/stepOne/stepTwo/stepThree/confidenceStamp seeds",
+        "KnotCuePocket/HomeView.swift empty-state accessibility label",
+        "KnotCuePocket/VisualComponents.swift rope/checkpoint/confidence visuals"
+      ],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-EMPTY-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/HomeView.swift empty-state accessibility label",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift",
+        "KnotCuePocket/Models.swift PM-specific ropePathCards/checkpointBeads/pocketRescueCue/stepOne/stepTwo/stepThree/confidenceStamp seeds",
+        "KnotCuePocket/VisualComponents.swift rope/checkpoint/confidence visuals"
+      ],
+      "pm_specific_refs": [
+        "KnotCuePocket/Models.swift PM-specific ropePathCards/checkpointBeads/pocketRescueCue/stepOne/stepTwo/stepThree/confidenceStamp seeds",
+        "KnotCuePocket/HomeView.swift empty-state accessibility label",
+        "KnotCuePocket/VisualComponents.swift rope/checkpoint/confidence visuals"
+      ],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-ERROR-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueEngine.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-PRIVACY-001": {
+      "status": "covered",
+      "source_refs": [
+        "Docs/PrivacyPolicy.md",
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift",
+        "KnotCuePocket/SettingsPrivacyView.swift"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-PREMIUM-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift",
+        "KnotCuePocket/PaywallView.swift",
+        "KnotCuePocket/PremiumStore.swift",
+        "KnotCuePocket/StoreKit/KnotCuePocket.storekit"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-AI-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueEngine.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift",
+        "KnotCuePocket/SettingsPrivacyView.swift"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "REQ-APPINTENT-001": {
+      "status": "covered",
+      "source_refs": [
+        "KnotCuePocket/HomeView.swift",
+        "KnotCuePocket/KnotCueDetailView.swift",
+        "KnotCuePocket/KnotCueIntents.swift",
+        "KnotCuePocket/KnotCueStore.swift",
+        "KnotCuePocket/KnotCueStudioView.swift"
+      ],
+      "pm_specific_refs": [],
+      "test_refs": [
+        "evidence/xcodebuild_test.log",
+        "KnotCuePocketTests/KnotCueEngineTests.swift testDraftCarriesPMKnotCueFields rejects stale template terms"
+      ],
+      "runtime_refs": [
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    }
+  },
+  "validation": {
+    "xcodebuild_build": {
+      "passed": true,
+      "command": "xcodebuild -project KnotCuePocket.xcodeproj -scheme KnotCuePocket -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build/DerivedData build",
+      "evidence": "evidence/xcodebuild_build.log"
+    },
+    "xcodebuild_test": {
+      "passed": true,
+      "command": "xcodebuild -project KnotCuePocket.xcodeproj -scheme KnotCuePocket -configuration Debug -destination 'platform=iOS Simulator,id=BBB7317F-76C6-4BD5-BF4B-EF6ABAEBA1F8' -derivedDataPath build/DerivedData test",
+      "evidence": "evidence/xcodebuild_test.log",
+      "test_count": 3
+    },
+    "simulator_install_launch_screenshot": {
+      "passed": true,
+      "command": "xcrun simctl install/launch/io screenshot com.knotcue.pocket on iPhone 17 simulator",
+      "evidence": [
+        "evidence/simulator_install_launch.log",
+        "evidence/xcode_runtime_report.json",
+        "evidence/knotcue_round2_launch.png",
+        "evidence/knotcue_round2_launch_relaunch.png"
+      ]
+    },
+    "source_readback": {
+      "passed": true,
+      "evidence": "evidence/source_shape_readback.json"
+    },
+    "json_readback": {
+      "passed": true,
+      "evidence": [
+        "evidence/real_acceptance_loop_round1_findings.json",
+        "evidence/real_acceptance_loop_round2_report.json",
+        "evidence/real_acceptance_report.json"
+      ]
+    }
+  },
+  "commit_refs": {
+    "base_head_before_loop": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
+    "origin_main_before_loop": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
+    "final_loop_commit": "pending_until_commit; exact pushed commit is reported in handoff/final stdout because a commit cannot self-reference its final hash inside its own tree",
+    "changed_files_pre_commit": [
+      "KnotCuePocket/AppView.swift",
+      "KnotCuePocket/HomeView.swift",
+      "KnotCuePocket/KnotCueEngine.swift",
+      "KnotCuePocket/KnotCueStudioView.swift",
+      "KnotCuePocket/Models.swift",
+      "KnotCuePocketTests/KnotCueEngineTests.swift",
+      "evidence/knotcue_round2_launch.png",
+      "evidence/knotcue_round2_launch_relaunch.png",
+      "evidence/real_acceptance_loop_round1_findings.json",
+      "evidence/simulator_bootstatus.log",
+      "evidence/simulator_install_launch.log",
+      "evidence/source_shape_readback.json",
+      "evidence/xcode_runtime_report.json",
+      "evidence/xcodebuild_build.log",
+      "evidence/xcodebuild_test.log"
+    ]
+  },
+  "blockers": [],
+  "status": "accepted_after_realacceptance_patch_loop"
+}

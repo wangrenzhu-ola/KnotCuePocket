@@ -1,0 +1,132 @@
+{
+  "schema_version": "real_acceptance_loop_round1_findings.v1",
+  "generated_at": "2026-07-08T03:52:46.811245+00:00",
+  "run_id": "codex-5app-production-20260708-095109",
+  "app_index": 5,
+  "app_name": "KnotCue Pocket",
+  "repo_path": "/Users/wangrenzhu/work/KnotCuePocket",
+  "git_head_before": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
+  "git_status_before": "clean",
+  "package_goal_map_ref": "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-005-knotcue-pocket/package_goal_map.md",
+  "expanded_pm_refs_inspected": [
+    "pm_brief.md",
+    "current_version_requirements.md",
+    "acceptance_gates.md",
+    "design_qa_gates.md",
+    "design_blueprint.md",
+    "upstream_context.md",
+    "future_versions.md",
+    "product_goal.md",
+    "feature_blocks.md",
+    "acceptance.md",
+    "acceptance_matrix.json",
+    "goal_manifest.json",
+    "product_fingerprint.json",
+    "market_signal_audit.json",
+    "market_signal_audit.md"
+  ],
+  "acceptance_pass_1_inputs": {
+    "goal_consumption_report": "/Users/wangrenzhu/work/KnotCuePocket/goal_consumption_report.json",
+    "current_real_acceptance_report": "/Users/wangrenzhu/work/KnotCuePocket/evidence/real_acceptance_report.json",
+    "source_files_sampled": "all Swift app/test files via rg/sed; source_shape_readback.json inspected",
+    "build_log": "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcodebuild_build.log",
+    "test_log": "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcodebuild_test.log",
+    "runtime_report": "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcode_runtime_report.json",
+    "runtime_screenshots": [
+      "/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_launch.png",
+      "/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_relaunch.png"
+    ],
+    "iap_acceptance": "/Users/wangrenzhu/work/KnotCuePocket/evidence/ios_iap_acceptance.json",
+    "compliance_acceptance": "/Users/wangrenzhu/work/KnotCuePocket/evidence/ios_compliance_acceptance.json"
+  },
+  "product_gap_findings": [
+    {
+      "id": "APP5-PRODUCT-SEED-001",
+      "severity": "medium",
+      "requirement_ids": [
+        "REQ-VIS-001",
+        "REQ-EMPTY-001",
+        "REQ-AI-001"
+      ],
+      "finding": "Default KnotCueDraft seed fields still contain brick/model-building terms such as 1x1/1x2/2x2, slope shoulders, clip tail, and widened body. PM goal requires scenario picker, rope path cards, checkpoint beads, pocket rescue cue, and confidence stamp.",
+      "evidence_refs": [
+        "KnotCuePocket/Models.swift:106-111",
+        "KnotCuePocketTests/KnotCueEngineTests.swift:25-26"
+      ]
+    },
+    {
+      "id": "APP5-PRODUCT-COPY-001",
+      "severity": "low",
+      "requirement_ids": [
+        "REQ-EMPTY-001",
+        "REQ-ERROR-001"
+      ],
+      "finding": "Some user-visible/test copy says build test and walk the steps. PM docs call for practice steps under pressure with no safety-critical rescue guarantee. Copy should be practice/checkpoint-specific.",
+      "evidence_refs": [
+        "KnotCuePocket/KnotCueEngine.swift:6",
+        "KnotCuePocket/KnotCueStudioView.swift:31"
+      ]
+    },
+    {
+      "id": "APP5-A11Y-HARDEN-001",
+      "severity": "low",
+      "requirement_ids": [
+        "REQ-VIS-001",
+        "REQ-EMPTY-001"
+      ],
+      "finding": "Visual hero/card accessibility exists, but the empty-state combined element can better enumerate rope path cards, checkpoint beads, pocket rescue cue, and confidence stamp from the package goal map.",
+      "evidence_refs": [
+        "KnotCuePocket/HomeView.swift:34-42"
+      ]
+    }
+  ],
+  "source_gap_findings": [
+    {
+      "id": "APP5-SOURCE-TEST-001",
+      "severity": "medium",
+      "finding": "Current tests assert the stale seed strings rather than preventing them. Add product-specific regression assertions so generic template terms do not return.",
+      "evidence_refs": [
+        "KnotCuePocketTests/KnotCueEngineTests.swift:23-27"
+      ]
+    }
+  ],
+  "ux_gap_findings": [
+    {
+      "id": "APP5-UX-SEED-001",
+      "severity": "medium",
+      "finding": "Starter cue should provide actual knot scenario / three-step local cue examples and confidence stamp matching office_hours_pain_gate: scenario picker plus three-step local knot cue and confidence stamp.",
+      "evidence_refs": [
+        "/Users/wangrenzhu/.local/state/app-factory-command-center/agent_gateway/jobs/pm-doc-manual-20260707T154737Z-5docs/PMAgent/product_goal_bundles/goal-005-knotcue-pocket/package_goal_map.md",
+        "KnotCuePocket/Models.swift:104-111"
+      ]
+    }
+  ],
+  "evidence_gap_findings": [
+    {
+      "id": "APP5-EVIDENCE-LOOP-001",
+      "severity": "medium",
+      "finding": "Repo had a real_acceptance_report.json and runtime/build/test evidence, but no formal round1 findings -> patch -> round2 delta artifacts for App4/App5 after initial repo-ready delivery.",
+      "evidence_refs": [
+        "/Users/wangrenzhu/work/KnotCuePocket/evidence/real_acceptance_report.json"
+      ]
+    },
+    {
+      "id": "APP5-EVIDENCE-FRESH-001",
+      "severity": "medium",
+      "finding": "Existing build/test/runtime evidence predates this patch loop; must be rerun after source hardening and recorded in round2 report.",
+      "evidence_refs": [
+        "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcodebuild_build.log",
+        "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcodebuild_test.log",
+        "/Users/wangrenzhu/work/KnotCuePocket/evidence/xcode_runtime_report.json"
+      ]
+    }
+  ],
+  "pass1_acceptance_status": "patch_required_for_product_specific_hardening",
+  "chosen_patch_plan": [
+    "Replace App5 seed/default draft strings with actual knot scenario rope path cards, checkpoint beads, pocket rescue cue, steps, and confidence stamp.",
+    "Retune App5 engine/user-facing copy from build-test/walk language to practice/checkpoint/confidence language while preserving behavior.",
+    "Harden App5 tests to assert PM-specific seed fields and reject stale generic template terms.",
+    "Add/adjust accessibility label for the App5 empty starter state to name rope path cards, checkpoint beads, pocket rescue cue, and confidence stamp."
+  ],
+  "blockers": []
+}

@@ -1,22 +1,28 @@
 {
+  "generated_at": "2026-07-08T03:56:56.864715+00:00",
   "source_repo_path": "/Users/wangrenzhu/work/KnotCuePocket",
   "xcodeproj": [
     "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket.xcodeproj"
   ],
   "package_swift": "/Users/wangrenzhu/work/KnotCuePocket/Package.swift",
   "source_files": [
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueStudioView.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueStore.swift",
     "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/AppView.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/PaywallView.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCuePocketApp.swift",
     "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/HomeView.swift",
     "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueDetailView.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/VisualComponents.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/Models.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/SettingsPrivacyView.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueIntents.swift",
     "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueEngine.swift",
-    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/PremiumStore.swift"
-  ]
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueIntents.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCuePocketApp.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueStore.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/KnotCueStudioView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/Models.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/PaywallView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/PremiumStore.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/SettingsPrivacyView.swift",
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocket/VisualComponents.swift"
+  ],
+  "test_files": [
+    "/Users/wangrenzhu/work/KnotCuePocket/KnotCuePocketTests/KnotCueEngineTests.swift"
+  ],
+  "git_head_at_validation": "8aa1e2b0aa6a07c8dfb003ae519c0c067396bc95",
+  "git_status_at_validation": "M KnotCuePocket/AppView.swift\n M KnotCuePocket/HomeView.swift\n M KnotCuePocket/KnotCueEngine.swift\n M KnotCuePocket/KnotCueStudioView.swift\n M KnotCuePocket/Models.swift\n M KnotCuePocketTests/KnotCueEngineTests.swift\n M evidence/simulator_install_launch.log\n M evidence/xcodebuild_build.log\n M evidence/xcodebuild_test.log\n?? evidence/knotcue_round2_launch.png\n?? evidence/knotcue_round2_launch_relaunch.png\n?? evidence/real_acceptance_loop_round1_findings.json\n?? evidence/simulator_bootstatus.log"
 }

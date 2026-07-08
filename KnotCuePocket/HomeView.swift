@@ -51,12 +51,13 @@ private struct EmptyKnotCueView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             Text("Start your first Knot Cue.").font(.title2.bold())
-            Text("Select scenario, rope path cards, checkpoint beads, then save a three-step practice card. KnotCue will render Ready, Practice, or Review without making live instructor, community ranking, or hidden-location claims.")
+            Text("Pick a real task scenario, follow three rope path cards, mark checkpoint beads, and save a pocket rescue cue with a confidence stamp. KnotCue stays local and never claims a live instructor, rescue guarantee, or community ranking.")
             MiniCueComparison(newText: "No saved cue yet", previousText: "Comparison appears after your first save")
             Button("Create Knot Cue", action: create).buttonStyle(.borderedProminent)
         }
         .padding()
         .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 24))
         .accessibilityElement(children: .combine)
+        .accessibilityLabel("Empty Knot Cue starter card with rope path cards, checkpoint beads, pocket rescue cue, confidence stamp, and Create Knot Cue button")
     }
 }

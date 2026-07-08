@@ -1,1 +1,12 @@
-{"xcode_runtime":"launched_on_booted_simulator","bundle_identifier":"com.knotcue.pocket","app_path":"/Users/wangrenzhu/Library/Developer/Xcode/DerivedData/KnotCuePocket-cdlvpdgjidkygcdcehnsopvnlzhz/Build/Products/Debug-iphonesimulator/KnotCuePocket.app","screenshot_ref":"/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_launch.png","install_launch_log_ref":"/Users/wangrenzhu/work/KnotCuePocket/evidence/simulator_install_launch.log","runtime_blocker":"none"}
+{
+  "schema_version": "xcode_runtime_report.v2",
+  "generated_at": "2026-07-08T03:56:56.884868+00:00",
+  "xcode_runtime": "installed_and_launched_on_booted_simulator",
+  "simulator_id": "BBB7317F-76C6-4BD5-BF4B-EF6ABAEBA1F8",
+  "bundle_identifier": "com.knotcue.pocket",
+  "app_path": "/Users/wangrenzhu/work/KnotCuePocket/build/DerivedData/Build/Products/Debug-iphonesimulator/KnotCuePocket.app",
+  "screenshot_ref": "/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_round2_launch.png",
+  "relaunch_screenshot_ref": "/Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_round2_launch_relaunch.png",
+  "install_launch_log_ref": "/Users/wangrenzhu/work/KnotCuePocket/evidence/simulator_install_launch.log",
+  "runtime_blocker": "none"
+}

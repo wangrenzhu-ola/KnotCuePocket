@@ -1,11 +1,11 @@
-app=/Users/wangrenzhu/Library/Developer/Xcode/DerivedData/KnotCuePocket-cdlvpdgjidkygcdcehnsopvnlzhz/Build/Products/Debug-iphonesimulator/KnotCuePocket.app
-udid=BBB7317F-76C6-4BD5-BF4B-EF6ABAEBA1F8
-2026-07-08T03:39:30Z
-com.knotcue.pocket: 31918
+app_path=/Users/wangrenzhu/work/KnotCuePocket/build/DerivedData/Build/Products/Debug-iphonesimulator/KnotCuePocket.app
+com.knotcue.pocket: 9778
 Detected file type from extension: PNG
 Note: No display specified. Defaulting to display: E382F908-F7C4-4BB6-9799-4998B5FCA450 (screenID: 1, name: LCD)
-Wrote screenshot to: /Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_launch.png
-com.knotcue.pocket: 32823
+Wrote screenshot to: /Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_round2_launch.png
+com.knotcue.pocket: 10754
 Detected file type from extension: PNG
 Note: No display specified. Defaulting to display: E382F908-F7C4-4BB6-9799-4998B5FCA450 (screenID: 1, name: LCD)
-Wrote screenshot to: /Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_relaunch.png
+Wrote screenshot to: /Users/wangrenzhu/work/KnotCuePocket/evidence/knotcue_round2_launch_relaunch.png
+screenshot=evidence/knotcue_round2_launch.png
+relaunch_screenshot=evidence/knotcue_round2_launch_relaunch.png

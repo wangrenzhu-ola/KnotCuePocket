@@ -17,7 +17,7 @@ struct AppView: View {
                         }
                     }
             }
-            .tabItem { Label("Scenes", systemImage: "link") }
+            .tabItem { Label("Knot Cues", systemImage: "link") }
 
             NavigationStack { SettingsPrivacyView() }
                 .tabItem { Label("Settings", systemImage: "gearshape") }

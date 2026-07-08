@@ -29,8 +29,8 @@ struct KnotCueStudioView: View {
                     .frame(height: 150)
                     .accessibilityLabel("Miniature knot cue preview")
             }
-            Section("Build cue") {
-                Picker("Build test mode", selection: $draft.readingMode) {
+            Section("Knot Cue practice run") {
+                Picker("Practice status", selection: $draft.readingMode) {
                     ForEach(ReadingMode.allCases) { Text($0.rawValue).tag($0) }
                 }.pickerStyle(.segmented)
                 if draft.readingMode == .tested {
